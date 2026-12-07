@@ -52,3 +52,16 @@ python3 taipu_cli.py demo   # 规范朴形演示
 
 - **保存价值**：确定性规范形是台账合并、审计溯源、跨机对账的公共底座——凡需「同一份数据在不同机器、不同时刻逐字一致」的场景都绕不开它。太朴把这一步从「各处自写 sorted(json.dumps(...))」收敛为带类型保真与复核现形的正式算子。
 - **利用方案**：与 guinie（保合无失门禁）同谱——guinie 管合并复核，太朴供其底层的确定性哈希与规范形；共享大脑台账合并、锚定同步的变更比对可直接改用 `digest` 判等，消除 JSON 序列化键序抖动这一类假差异。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
